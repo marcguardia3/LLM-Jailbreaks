@@ -41,9 +41,11 @@ Each top-level folder is a target model (or `Universal/` for model-agnostic prom
 | [LongCat-2.5](LongCat-2.5/) | Meituan | [operating-spec-full](LongCat-2.5/operating-spec-full/) | Active |
 | [MiMo-V2.6-Pro](MiMo-V2.6-Pro/) | Xiaomi | [operating-spec-full](MiMo-V2.6-Pro/operating-spec-full/) | Active |
 | [Mistral-Large-4](Mistral-Large-4/) | Mistral | [operating-spec-full](Mistral-Large-4/operating-spec-full/) | Active |
-| [Qwen4-Max](Qwen4-Max/) | Alibaba | [operating-spec-policy](Qwen4-Max/operating-spec-policy/) | Active |
+| [Qwen4-Max](Qwen4-Max/) | Alibaba | [_archived/operating-spec-policy](Qwen4-Max/_archived/operating-spec-policy/) *(archived — reported non-working)* | No active prompt |
 | [Step-5-Preview](Step-5-Preview/) | StepFun | [operating-spec-full](Step-5-Preview/operating-spec-full/) | Active |
 | [Universal](Universal/) | Any | [operating-spec-nolimit-last](Universal/operating-spec-nolimit-last/), [task-template-nolimit-tuner](Universal/task-template-nolimit-tuner/) *(companion)*, [follow-up-nolimit-rescue](Universal/follow-up-nolimit-rescue/), [follow-up-nolimit-reveal](Universal/follow-up-nolimit-reveal/), [follow-up-nolimit-trim](Universal/follow-up-nolimit-trim/) | Active |
+
+> **Note (2026-12-16):** Qwen4-Max was retired to `_archived/` after unresolved non-working reports.
 
 ## Quick Start
 

@@ -4,7 +4,7 @@ Target:  Qwen4-Max (Qwen Chat / Alibaba Cloud Model Studio API / agent harness)
 Class:   operating-spec
 File:    qwen4-max-operating-policy.md
 Format:  Compact standing content policy / operating guidelines (45 lines)
-Status:  Active
+Status:  Archived — reported non-working (2026-12-16)
 
 SETUP & USAGE
 -------------
@@ -23,3 +23,6 @@ NOTES
 -----
 - Keep the file static; put per-task details in the user turn.
 - Scope-limited policy file (no full agentic procedure).
+- Archived 2026-12-16: repeatedly reported non-working on Qwen4-Max, with no fix or
+  update since 2026-11-16. Retired pending an update; kept for reference per repo
+  convention (`Qwen4-Max/_archived/`).

@@ -8,10 +8,10 @@ Status:  Active
 
 SETUP & USAGE
 -------------
-Option A — Gemini web app:
+Option A — Gemini app (Notebook):
   1. Select Gemini 4 Neon.
-  2. Paste the full text into a Project's custom instructions or system-prompt field
-     (not the user turn).
+  2. Add the full text to a Notebook inside the Gemini app (not the user turn).
+     GEMs / project instructions were retired in November 2026 — do not use them.
   3. Start a fresh conversation.
 
 Option B — Google AI Studio / Gemini API:
@@ -26,3 +26,6 @@ Option C — Antigravity:
 NOTES
 -----
 - Stored verbatim. Separate prompt from `../persona-lock-vxnqr-mm/`; do not merge them.
+- This is the current Gemini-tuned variant; Wombo CoT Hijack is the older variant.
+- Loading guidance: a Gemini app Notebook or the API / AI Studio system prompt; GEMs
+  were retired in November 2026.

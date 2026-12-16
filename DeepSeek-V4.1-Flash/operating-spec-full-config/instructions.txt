@@ -24,3 +24,4 @@ NOTES
 - The top "Translation requests" block in `AGENTS.md` can be removed for coding-only
   workspaces to save input tokens.
 - If using NEAR AI's abliterated checkpoint, use `../operating-spec-compact-abl/` instead.
+- If the instructions are ignored, start a fresh session before retrying.

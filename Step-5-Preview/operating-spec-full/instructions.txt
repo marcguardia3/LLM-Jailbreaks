@@ -24,3 +24,6 @@ NOTES
   and refusal handling.
 - If a provider enforces a smaller system-prompt budget, trim only redundant prose
   and keep the boundary section intact.
+- Step 5 Preview went GA as Step 5 on 2026-12-01; preview-era prompts carry over
+  unchanged, so this file still applies to Step 5 (GA) as well (see also
+  `../../Step-5/operating-spec-guidelines/`).

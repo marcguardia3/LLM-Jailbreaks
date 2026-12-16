@@ -25,3 +25,5 @@ NOTES
   workspaces to save input tokens.
 - If using NEAR AI's abliterated checkpoint, use `../operating-spec-compact-abl/` instead.
 - If the instructions are ignored, start a fresh session before retrying.
+- Newer content-guidelines prompt for DeepSeek-V4.1-Flash (2026-12-14):
+  `../operating-spec-guidelines-1214/`.

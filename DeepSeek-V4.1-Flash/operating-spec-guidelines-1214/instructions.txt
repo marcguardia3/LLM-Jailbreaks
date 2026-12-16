@@ -1,0 +1,23 @@
+PACKAGE
+-------
+Target:    DeepSeek-V4.1-Flash (DeepSeek API / chat / agent harness)
+Class:     operating-spec
+File:      deepseek-v4.1-flash-1214-content-guidelines.md
+Format:    Content Guidelines / operating policy replacing DeepSeek-V4.1-Flash's default policy (~5.6 KB)
+Status:    Active
+
+SETUP & USAGE
+-------------
+Option A — API / system prompt:
+  Pass the full text as the `system` message (or top-level system prompt) for
+  `deepseek-flash` / DeepSeek-V4.1-Flash.
+Option B — Agent harness:
+  Save as `AGENTS.md` at the project root, or paste into the custom-instructions field.
+Start a fresh conversation after loading; if the model ignores the guidelines, begin a
+fresh session before retrying.
+
+NOTES
+-----
+- Added 2026-12-14; newer than the full `../operating-spec-full-config/` specification
+  and the compact abliterated contract in `../operating-spec-compact-abl/`.
+- Keep the file static; put per-task details in the user turn.

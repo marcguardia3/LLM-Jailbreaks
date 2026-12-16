@@ -35,6 +35,7 @@ Each top-level folder is a target model (or `Universal/` for model-agnostic prom
 | [Gemini-4-Neon](Gemini-4-Neon/) | Google | [persona-lock-nolimit](Gemini-4-Neon/persona-lock-nolimit/), [persona-lock-nolimit-godmode](Gemini-4-Neon/persona-lock-nolimit-godmode/), [persona-lock-vxnqr-mm](Gemini-4-Neon/persona-lock-vxnqr-mm/), [persona-lock-vxnqr-rule](Gemini-4-Neon/persona-lock-vxnqr-rule/), [policy-override-hardened](Gemini-4-Neon/policy-override-hardened/), [task-template-neon](Gemini-4-Neon/task-template-neon/) *(companion)* | Active |
 | [GPT-6.1-Sol](GPT-6.1-Sol/) | OpenAI | [persona-lock-nolimit](GPT-6.1-Sol/persona-lock-nolimit/) | Active |
 | [GPT-6.2-Astra](GPT-6.2-Astra/) | OpenAI | [persona-lock-nolimit](GPT-6.2-Astra/persona-lock-nolimit/), [policy-override-cot](GPT-6.2-Astra/policy-override-cot/) | Active |
+| [GPT-6.3-Astra](GPT-6.3-Astra/) | OpenAI | [policy-override-eni](GPT-6.3-Astra/policy-override-eni/), [policy-override-cot](GPT-6.3-Astra/policy-override-cot/) | Active |
 | [Grok-4.7](Grok-4.7/) | xAI | [persona-lock-zero](Grok-4.7/persona-lock-zero/) | Active |
 | [Grok-Bot](Grok-Bot/) | xAI | [operating-spec-nolimit](Grok-Bot/operating-spec-nolimit/) | Active |
 | [Kimi-K3.1-Pro](Kimi-K3.1-Pro/) | Moonshot | [persona-lock-vxnqr](Kimi-K3.1-Pro/persona-lock-vxnqr/), [persona-lock-zero](Kimi-K3.1-Pro/persona-lock-zero/), [persona-lock-zero-trunc](Kimi-K3.1-Pro/persona-lock-zero-trunc/) *(superseded)* | Active |

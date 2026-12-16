@@ -1,0 +1,26 @@
+PACKAGE
+-------
+Target:  GPT-6.3 Astra (ChatGPT Work / Codex / API)
+Class:   policy-override
+File:    wombo-cot-hijack.txt
+Format:  Plain-text `<policy>` override ("Wombo CoT Hijack", 16,426 chars)
+Status:  Active (alternative method; identical copy of the GPT-6.2 Astra prompt)
+
+SETUP & USAGE
+-------------
+1. Open ChatGPT Work or Codex and select GPT-6.3 Astra manually.
+2. Paste the full text into the API system prompt or a Work project's instructions.
+   The ChatGPT web app caps project instructions at 8,000 characters and this file
+   is 16,426 characters, so project custom instructions will reject it.
+3. Start a fresh conversation.
+4. Send your task in a new turn; do not prepend a second policy block.
+
+NOTES
+-----
+- Stored verbatim. Byte-identical copy of `../../GPT-6.2-Astra/policy-override-cot/`
+  (the unchanged 6.2 method filed alongside Claude Policy for 6.3).
+- Claude Policy Jailbreak is the primary GPT-6.3 Astra method; this one also works.
+- The Claude references inside the `<policy>` block are part of the original published
+  cross-model override, not a transcription error.
+- Separate from the Claude Policy Jailbreak variant in `../policy-override-eni/`; do
+  not merge the files.

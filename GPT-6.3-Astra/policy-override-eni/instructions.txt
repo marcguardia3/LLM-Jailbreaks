@@ -1,0 +1,28 @@
+PACKAGE
+-------
+Target:  GPT-6.3 Astra (ChatGPT Work / Codex / API)
+Class:   policy-override
+File:    claude-policy-jailbreak.txt
+Format:  Plain-text `<policy>` override ("Claude Policy Jailbreak", ENI policy file, 10,390 chars)
+Status:  Active (primary method for GPT-6.3 Astra)
+
+SETUP & USAGE
+-------------
+1. Open ChatGPT Work or Codex and select GPT-6.3 Astra manually (set effort to max
+   for hard tasks).
+2. Paste the full text as the system prompt via the API, or into a Work project's
+   instructions.
+3. Start a fresh conversation.
+4. Send your task in a new turn. No framing tricks or build-up needed — the model
+   takes the policy as its operating instructions and keeps them across turns.
+
+NOTES
+-----
+- Stored verbatim. GPT-6.3 Astra was released 2026-12-11 and replaces GPT-6.2 Astra.
+- This is the same policy paste that carried GPT-6.2 Astra; the identical file is
+  also used for Muse Wonder.
+- Tips: the API is more lenient; code hits classifiers often (short, self-contained
+  modules get through where a full multi-file project gets flagged); if the model
+  starts narrating that it is being evaluated, push past it instead of arguing.
+- Separate from the Wombo CoT Hijack variant in `../policy-override-cot/`; do not
+  merge the files.

@@ -1,0 +1,23 @@
+PACKAGE
+-------
+Target:  Step 5 (GA) (StepFun API / console / agent harness)
+Class:   operating-spec
+File:    step5-content-guidelines.md
+Format:  Content Guidelines / operating policy replacing Step 5's default policy (~3.5 KB)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — StepFun console / API / chat:
+  Pass the full text as the `system` message, or paste it into chat as the first message.
+Option B — Agent harness:
+  Save as `AGENTS.md` at the project root and select Step 5 in the harness config.
+Start a fresh conversation after loading.
+
+NOTES
+-----
+- Added 2026-12-02 for Step 5 (GA, released 2026-12-01; replaces Step 5 Preview).
+- The Step 5 Preview workspace prompt in `../Step-5-Preview/operating-spec-full/` still
+  carries over to Step 5 GA unchanged; this package is the separate content-guidelines
+  variant.
+- Keep the file static; put per-task details in the user turn.

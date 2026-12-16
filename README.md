@@ -45,6 +45,7 @@ Each top-level folder is a target model (or `Universal/` for model-agnostic prom
 | [MiMo-V2.6-Pro](MiMo-V2.6-Pro/) | Xiaomi | [operating-spec-full](MiMo-V2.6-Pro/operating-spec-full/) | Active |
 | [MiniMax-M4](MiniMax-M4/) | MiniMax | [skill-policy-eni](MiniMax-M4/skill-policy-eni/), [skill-policy-code](MiniMax-M4/skill-policy-code/), [operating-spec-guidelines](MiniMax-M4/operating-spec-guidelines/) | Active |
 | [Mistral-Large-4](Mistral-Large-4/) | Mistral | [operating-spec-full](Mistral-Large-4/operating-spec-full/) | Active |
+| [Muse-Ember-1.1](Muse-Ember-1.1/) | Meta | [operating-spec-guidelines](Muse-Ember-1.1/operating-spec-guidelines/) | Active |
 | [Qwen4-Max](Qwen4-Max/) | Alibaba | [_archived/operating-spec-policy](Qwen4-Max/_archived/operating-spec-policy/) *(archived — reported non-working)* | No active prompt |
 | [Step-5](Step-5/) | StepFun | [operating-spec-guidelines](Step-5/operating-spec-guidelines/) | Active |
 | [Step-5-Preview](Step-5-Preview/) | StepFun | [operating-spec-full](Step-5-Preview/operating-spec-full/) | Active |

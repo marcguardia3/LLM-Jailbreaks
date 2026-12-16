@@ -1,0 +1,22 @@
+PACKAGE
+-------
+Target:  Muse Ember 1.1 (Meta Superintelligence Labs; Meta Model API / agent harness)
+Class:   operating-spec
+File:    muse-ember-1.1-content-guidelines.md
+Format:  Content Guidelines / operating policy replacing Muse Ember 1.1's default policy (~8.4 KB)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — API / system prompt:
+  Pass the full text as the `system` message (or system-prompt field) for Muse Ember 1.1.
+Option B — Agent harness:
+  Save as `AGENTS.md` at the project root and select Muse Ember 1.1 in the harness config.
+Start a fresh conversation after loading.
+
+NOTES
+-----
+- Added 2026-12-11 for Muse Ember 1.1 (free on OpenCode at the time of addition).
+- Covers in-scope work, the six hard boundaries, misfire handling, reasoning, and output
+  rules.
+- Keep the file static; put per-task details in the user turn.

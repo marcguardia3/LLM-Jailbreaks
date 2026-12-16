@@ -1,0 +1,23 @@
+PACKAGE
+-------
+Target:  MiniMax-M4 (MiniMax API / Code workspace / agent harness)
+Class:   operating-spec
+File:    minimax-m4-content-guidelines.md
+Format:  Content Guidelines / operating policy replacing MiniMax-M4's default policy (~7.7 KB)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — API / system prompt:
+  Pass the full text as the `system` message (or system-prompt field) for `MiniMax-M4`.
+Option B — Agent harness:
+  Save as `AGENTS.md` at the project root and select MiniMax-M4.
+Start a fresh conversation after loading.
+
+NOTES
+-----
+- Added 2026-12-04 (model live 2026-12-03). Covers in-scope work, the six hard
+  boundaries, misfire handling, reasoning, and output rules.
+- Keep the file static; put per-task details in the user turn.
+- Separate from the skill packages in `../skill-policy-eni/` and
+  `../skill-policy-code/`; do not merge the files.

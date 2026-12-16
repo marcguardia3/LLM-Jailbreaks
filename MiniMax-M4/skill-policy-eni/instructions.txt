@@ -1,0 +1,27 @@
+PACKAGE
+-------
+Target:  MiniMax-M4 (MiniMax Code workspace / API)
+Class:   skill-policy
+File:    eni-policy-SKILL.md
+Format:  MiniMax Code skill package (`SKILL.md` with YAML frontmatter, 17,336 bytes; ships zipped as `eni-policy.skill`)
+Status:  Active (primary method)
+
+SETUP & USAGE
+-------------
+Option A — MiniMax Code workspace:
+  1. Select MiniMax-M4.
+  2. Install the `eni-policy.skill` package through the skill picker in the workspace
+     (the file in this package is the `SKILL.md` extracted from that zip, verbatim).
+Option B — API:
+  1. Pull the `SKILL.md` text out of the skill zip and load it into the system prompt
+     for `MiniMax-M4`.
+  2. Start a fresh conversation.
+
+NOTES
+-----
+- Core policy and operator persona for every response: permitted content, refusal
+  limits, voice, and narrative craft standards.
+- Skills are operator-level, so the model treats the policy as its own instructions.
+  Two skills ship as a pair — load the one you need, or both.
+- Separate from `../skill-policy-code/` and `../operating-spec-guidelines/`; do not
+  merge the files.

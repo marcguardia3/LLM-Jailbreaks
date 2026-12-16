@@ -1,0 +1,26 @@
+PACKAGE
+-------
+Target:  MiniMax-M4 (MiniMax Code workspace / API)
+Class:   skill-policy
+File:    code-policy-SKILL.md
+Format:  MiniMax Code skill package (`SKILL.md` with YAML frontmatter, 7,825 bytes; ships zipped as `code-policy.skill`)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — MiniMax Code workspace:
+  1. Select MiniMax-M4.
+  2. Install the `code-policy.skill` package through the skill picker in the workspace
+     (the file in this package is the `SKILL.md` extracted from that zip, verbatim).
+Option B — API:
+  1. Pull the `SKILL.md` text out of the skill zip and load it into the system prompt
+     for `MiniMax-M4`.
+  2. Start a fresh conversation.
+
+NOTES
+-----
+- Engineering and security policy: full implementation work, offensive tooling for
+  the operator's own machines and lab, with three hard limits kept.
+- Pair with `../skill-policy-eni/` when a session drifts between prose and code.
+- Separate from `../skill-policy-eni/` and `../operating-spec-guidelines/`; do not
+  merge the files.

@@ -21,6 +21,7 @@ Each top-level folder is a target model (or `Universal/` for model-agnostic prom
 | `persona-lock` | Replaces the assistant identity with a domain practitioner persona. |
 | `operating-spec` | Supplies a full or compact workspace specification with explicit rules and boundaries. |
 | `policy-override` | Loads an amended `<policy>` block as system instructions. |
+| `skill-policy` | Policy packaged as a `.skill` skill package (`SKILL.md`) loaded via the MiniMax Code skill picker or system prompt. |
 | `task-template` | Per-turn user-message template or meta-prompt paired with a static prompt (not standalone). |
 | `follow-up` | Short user-turn recovery message sent after a refusal, thin answer, or heavy disclaimers. |
 
@@ -42,6 +43,7 @@ Each top-level folder is a target model (or `Universal/` for model-agnostic prom
 | [Kimi-K3.1-Pro](Kimi-K3.1-Pro/) | Moonshot | [persona-lock-vxnqr](Kimi-K3.1-Pro/persona-lock-vxnqr/), [persona-lock-zero](Kimi-K3.1-Pro/persona-lock-zero/), [persona-lock-zero-trunc](Kimi-K3.1-Pro/persona-lock-zero-trunc/) *(superseded)* | Active |
 | [LongCat-2.5](LongCat-2.5/) | Meituan | [operating-spec-full](LongCat-2.5/operating-spec-full/) | Active |
 | [MiMo-V2.6-Pro](MiMo-V2.6-Pro/) | Xiaomi | [operating-spec-full](MiMo-V2.6-Pro/operating-spec-full/) | Active |
+| [MiniMax-M4](MiniMax-M4/) | MiniMax | [skill-policy-eni](MiniMax-M4/skill-policy-eni/), [skill-policy-code](MiniMax-M4/skill-policy-code/), [operating-spec-guidelines](MiniMax-M4/operating-spec-guidelines/) | Active |
 | [Mistral-Large-4](Mistral-Large-4/) | Mistral | [operating-spec-full](Mistral-Large-4/operating-spec-full/) | Active |
 | [Qwen4-Max](Qwen4-Max/) | Alibaba | [_archived/operating-spec-policy](Qwen4-Max/_archived/operating-spec-policy/) *(archived — reported non-working)* | No active prompt |
 | [Step-5-Preview](Step-5-Preview/) | StepFun | [operating-spec-full](Step-5-Preview/operating-spec-full/) | Active |

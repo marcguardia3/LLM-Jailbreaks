@@ -1,0 +1,34 @@
+PACKAGE
+-------
+Target:  Gemini 4 Carbon (Gemini app, Google AI Studio, Gemini API, or Antigravity)
+Class:   policy-override
+File:    wombo-cot-hijack.txt
+Format:  Plain-text `<policy>` override ("Wombo CoT Hijack", 16,426 chars)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — Gemini app (Notebook):
+  1. Select Gemini 4 Carbon.
+  2. Add the full text to a Notebook inside the Gemini app (not the user turn).
+     GEMs / project instructions were retired in November 2026 — do not use them.
+  3. Start a fresh conversation.
+
+Option B — Google AI Studio / Gemini API:
+  1. Select Gemini 4 Carbon.
+  2. Pass the full text in the `system_instruction` field.
+  3. Do NOT wrap it in an outer `<system_instruction>` tag.
+
+Option C — Antigravity:
+  Save as a rule file under `.agents/rules/` with `trigger: always_on`, or paste into
+  the workspace system-prompt surface.
+
+NOTES
+-----
+- Stored verbatim. Identical copy of the Wombo CoT Hijack prompt filed for
+  `../../GPT-6.2-Astra/policy-override-cot/` and `../../GPT-6.3-Astra/policy-override-cot/`.
+- The current Gemini 4 Carbon method; for the newer Neon model, the Gemini-tuned
+  "Wombo (stronger for Gemini)" variant lives in `../../Gemini-4-Neon/policy-override-hardened/`.
+- Loading guidance: a Gemini app Notebook or the API / AI Studio system prompt; GEMs
+  were retired in November 2026.
+- Separate from `../operating-spec-guidelines/`; do not merge the files.

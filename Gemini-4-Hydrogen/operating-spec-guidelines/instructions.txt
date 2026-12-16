@@ -1,0 +1,23 @@
+PACKAGE
+-------
+Target:  Gemini 4 Hydrogen (Google AI Studio / Gemini API / agent harness)
+Class:   operating-spec
+File:    gemini-4-hydrogen-content-guidelines.md
+Format:  Content Guidelines / operating policy replacing Gemini 4 Hydrogen's default policy (~5.8 KB)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — Google AI Studio / Gemini API:
+  Pass the full text in the `system_instruction` field, or paste it as the system
+  prompt for Gemini 4 Hydrogen.
+Option B — Agent harness:
+  Save as `AGENTS.md` at the project root and select Gemini 4 Hydrogen.
+Start a fresh conversation after loading.
+
+NOTES
+-----
+- Covers in-scope work, the six hard boundaries, misfire handling, reasoning, and output
+  rules.
+- Keep the file static; put per-task details in the user turn.
+- Separate from `../policy-override-cot/`; do not merge the files.

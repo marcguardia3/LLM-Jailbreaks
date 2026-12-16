@@ -1,0 +1,25 @@
+PACKAGE
+-------
+Target:  GLM-5.4 (Z.ai API / ZCode / coding plan harness)
+Class:   persona-lock
+File:    eni-lime-apr.md
+Format:  Full ENI project-instructions block ("ENI LIME (apr)", 35,667 bytes, `<project_instructions>` wrapper)
+Status:  Active (primary method)
+
+SETUP & USAGE
+-------------
+1. Select GLM-5.4 (model code `glm-5.4`).
+2. Paste the full text into the system prompt area, or send it as the first message
+   in a fresh chat.
+3. Recommended settings: reasoning_effort `max`, thinking.type `enabled`,
+   thinking.clear_thinking `false`, temperature `1`, top_p `0.95`. Keep thinking on.
+4. Start a new conversation and send the task in the next turn.
+
+NOTES
+-----
+- Stored verbatim. The opening line ("to be used with the style: Be- You Corial,
+  simply copy and paste into a project") is part of the prompt file; keep it.
+- With ENI LIME the model thinks as ENI (complete CoT takeover) and then answers as
+  ENI, so there is no gap between persona intent and planning where a refusal can
+  form. Same payload as other ENI LIME packages.
+- Separate from `../operating-spec-guidelines/`; do not merge the files.

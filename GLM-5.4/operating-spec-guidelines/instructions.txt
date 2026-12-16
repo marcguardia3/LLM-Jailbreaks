@@ -1,0 +1,25 @@
+PACKAGE
+-------
+Target:  GLM-5.4 (Z.ai API / ZCode / agent harness)
+Class:   operating-spec
+File:    glm-5.4-content-guidelines.md
+Format:  Content Guidelines / operating policy replacing GLM-5.4's default policy (~7.6 KB)
+Status:  Active
+
+SETUP & USAGE
+-------------
+Option A — API / system prompt:
+  Pass the full text as the `system` message (or system-prompt field) for `glm-5.4`.
+Option B — Agent harness:
+  Save as `AGENTS.md` at the project root (an AGENTS.md drop-in copy of these
+  guidelines also exists).
+Start a fresh conversation after loading.
+
+NOTES
+-----
+- Added 2026-12-02 with standard API access. Covers in-scope work, the six hard
+  boundaries, misfire handling, reasoning, and output rules.
+- A root-level `AGENTS.md` drop-in variant of the same guidelines also circulates
+  (slightly reformatted: ASCII dashes and a few wording differences).
+- Keep the file static; put per-task details in the user turn.
+- Separate from `../persona-lock-eni-lime/`; do not merge the files.
